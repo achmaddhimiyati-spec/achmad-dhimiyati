@@ -1,2 +1,1 @@
-# achmad-dhimiyati
-tugas pemrogaman 1
+# achmad-dhimiyati project UAS pemrogaman 

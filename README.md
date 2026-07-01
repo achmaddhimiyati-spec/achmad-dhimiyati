@@ -1,1 +1,2 @@
-# achmad-dhimiyati project UAS pemrogaman 
+# sistem-informasi-mahasiswa
+tugas UAS pemrogaman komputer 1
